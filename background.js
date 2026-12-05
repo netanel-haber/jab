@@ -34,7 +34,7 @@ const check = async () => {
     .map((k) => NAMES[k] ?? k)
     .join("+");
   chrome.action.setBadgeText({ text: shortcut ? "" : "!" });
-  chrome.action.setTitle({ title: shortcut ? `jab: ${keys} (click to change it)` : "jab has no shortcut: click to set one" });
+  chrome.action.setTitle({ title: shortcut ? `jab: ${keys} (click to change the shortcut)` : "jab has no shortcut: click to set one" });
 };
 chrome.runtime.onInstalled.addListener(check);
 chrome.runtime.onStartup.addListener(check);
