@@ -15,5 +15,5 @@
       "description": "Highlight the button, link or field you most likely want; press Enter to use it"
     }
   },
-  "action": { "default_title": "jab: Ctrl+. (click to change it)" }
+  "action": { "default_title": "jab: Ctrl+. (click to change the shortcut)" }
 }

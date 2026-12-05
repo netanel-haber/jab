@@ -12,13 +12,13 @@
 
 The ranker is an 18 KB LightGBM (2016) model. It runs in your browser in about 2 ms and makes no network requests ([privacy](https://jab.run/PRIVACY.html)).
 
-- The first <kbd>Ctrl</kbd>+<kbd>.</kbd> highlights the top pick (badge <kbd>Enter</kbd> 1↘) and up to 3 more, with numbered badges and arrows. jab shows fewer when it is unsure. If every pick is a list item or a deep link, the last pick is the page's search box. Nothing is focused yet, so nothing pops open.
+- The first <kbd>Ctrl</kbd>+<kbd>.</kbd> highlights the top pick (badge <kbd>Enter</kbd> 1↘) and up to 3 more, with numbered badges and arrows. jab shows fewer when it is unsure. If every pick is a list item or a deep link, the last pick is the page's search box. The pick is not focused yet, so nothing opens.
 - <kbd>Enter</kbd> presses the highlighted button, follows the link or focuses the field. On a highlighted text field, you can just start typing.
-- <kbd>Ctrl</kbd>+<kbd>.</kbd> again moves to the next pick.
+- <kbd>Ctrl</kbd>+<kbd>.</kbd> again moves the focus to the next pick.
 
 Anything else (<kbd>Esc</kbd>, a click, another key) ends the session.
 
-You can also click jab's toolbar button.
+To change the shortcut, click jab's toolbar button.
 
 Open source (MIT): [github.com/netanel-haber/jab](https://github.com/netanel-haber/jab)
 
