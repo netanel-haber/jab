@@ -1,6 +1,6 @@
 <img src="https://jab.run/icon.png" alt="jab" height="64">
 
-**Smart Tab.** Press <kbd>Ctrl</kbd>+<kbd>.</kbd> to highlight the button, link or field you most likely want on the page. <kbd>Enter</kbd> uses it.
+**Smart Tab.** Press <kbd>Ctrl</kbd>+<kbd>.</kbd> to highlight the button, link or field you most likely want on the page. Press <kbd>Enter</kbd> to use it.
 
 **[Add to Chrome](https://chromewebstore.google.com/detail/jab/dfnikmnfgjnbmhfnpeigignlgpkggbji)**
 
@@ -13,7 +13,7 @@
 The ranker is an 18 KB LightGBM (2016) model. It runs in your browser in about 2 ms and makes no network requests ([privacy](https://jab.run/PRIVACY.html)).
 
 - The first <kbd>Ctrl</kbd>+<kbd>.</kbd> highlights the top pick (badge <kbd>Enter</kbd> 1↘) and up to 3 more, with numbered badges and arrows. jab shows fewer when it is unsure. If every pick is a list item or a deep link, the last pick is the page's search box. Nothing is focused yet, so nothing pops open.
-- <kbd>Enter</kbd> uses the highlighted control: it presses a button, follows a link or focuses a field. On a highlighted text field, you can just start typing.
+- <kbd>Enter</kbd> presses the highlighted button, follows the link or focuses the field. On a highlighted text field, you can just start typing.
 - <kbd>Ctrl</kbd>+<kbd>.</kbd> again moves to the next pick.
 
 Anything else (<kbd>Esc</kbd>, a click, another key) ends the session.

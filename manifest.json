@@ -3,7 +3,7 @@
   "name": "jab",
   "version": "1.1.0",
   "homepage_url": "https://jab.run",
-  "description": "Smart Tab: Ctrl+. highlights the button, link or field you most likely want. Enter uses it.",
+  "description": "Smart Tab: Ctrl+. highlights the button, link or field you most likely want. Press Enter to use it.",
   "icons": {
     "128": "docs/icon.png"
   },
@@ -12,7 +12,7 @@
   "commands": {
     "jab": {
       "suggested_key": { "default": "Ctrl+Period", "mac": "MacCtrl+Period" },
-      "description": "Highlight the button, link or field you most likely want; Enter uses it"
+      "description": "Highlight the button, link or field you most likely want; press Enter to use it"
     }
   },
   "action": { "default_title": "jab: Ctrl+. (click to change it)" }
