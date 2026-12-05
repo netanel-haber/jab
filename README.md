@@ -1,6 +1,6 @@
 <img src="https://jab.run/icon.png" alt="jab" height="64">
 
-**Smart Tab.** Pressing <kbd>Ctrl</kbd>+<kbd>.</kbd> will highlight the control/field that the ranker assumes you want, based on the current page, focused elements, etc. <kbd>Enter</kbd> uses it.
+**Smart Tab.** Press <kbd>Ctrl</kbd>+<kbd>.</kbd> to highlight the button, link or field you most likely want on the page. <kbd>Enter</kbd> uses it.
 
 **[Add to Chrome](https://chromewebstore.google.com/detail/jab/dfnikmnfgjnbmhfnpeigignlgpkggbji)**
 
@@ -10,15 +10,15 @@
 
 <img src="https://jab.run/demo.gif" width="840" alt="jab on a news page: Ctrl+. highlights the top story, and Enter opens it.">
 
-The ranker is lean: Just 18KB, LightGBM (2016) trees running in-browser CPU-only in about 2ms. No network requests, nothing leaves the browser ([privacy](https://jab.run/PRIVACY.html)).
+The ranker is an 18 KB LightGBM (2016) model. It runs in your browser in about 2 ms and makes no network requests ([privacy](https://jab.run/PRIVACY.html)).
 
-- The first <kbd>Ctrl</kbd>+<kbd>.</kbd> will highlight the control (its badge reads <kbd>Enter</kbd> 1↘), as well as up to 3 other picks with small numbered badges, each with an arrow to its control: fewer when jab isn't sure of them, and the page's search box among them when they are all list items or deep links, as a way on to anything else. Nothing is focused yet, so nothing pops open.
-- <kbd>Enter</kbd>: uses the highlighted control. A button is pressed, a link followed, a field focused (a date picker opens). Or just type: a highlighted text field gets the focus and what you type.
-- <kbd>Ctrl</kbd>+<kbd>.</kbd> again: the focus moves to the next pick.
+- The first <kbd>Ctrl</kbd>+<kbd>.</kbd> highlights the top pick (badge <kbd>Enter</kbd> 1↘) and up to 3 more, with numbered badges and arrows. jab shows fewer when it is unsure. If every pick is a list item or a deep link, the last pick is the page's search box. Nothing is focused yet, so nothing pops open.
+- <kbd>Enter</kbd> uses the highlighted control: it presses a button, follows a link or focuses a field. On a highlighted text field, you can just start typing.
+- <kbd>Ctrl</kbd>+<kbd>.</kbd> again moves to the next pick.
 
-Anything else you do (<kbd>Esc</kbd>, clicking, another key) ends it, and the next <kbd>Ctrl</kbd>+<kbd>.</kbd> will be a new session.
+Anything else (<kbd>Esc</kbd>, a click, another key) ends the session.
 
-Another shortcut: click jab's button in the toolbar.
+You can also click jab's toolbar button.
 
 Open source (MIT): [github.com/netanel-haber/jab](https://github.com/netanel-haber/jab)
 
